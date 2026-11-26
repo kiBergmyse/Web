@@ -1,3 +1,5 @@
+package back.check;
+
 public class Validator {
 
     public ValidatedInput validate(String xText, String yText, String rText)
@@ -11,8 +13,8 @@ public class Validator {
         rText = rText.trim();
 
         if (!xText.matches("-?\\d+")
-                || !rText.matches("\\d+")
-                || !yText.matches("-?\\d{1,10}(\\.\\d{1,15})?")) {
+         || !rText.matches("\\d+")
+         || !yText.matches("-?\\d{1,10}(\\.\\d{1,15})?")) {
             throw new ValidationException("Некорректный формат данных");
         }
 

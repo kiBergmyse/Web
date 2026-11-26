@@ -1,3 +1,5 @@
+package back.check;
+
 public class AreaChecker {
     public boolean isHit(double x, double y, double r) {
         double h = r / 2;

@@ -1,3 +1,5 @@
+package back.connection;
+
 public class ErrorResp {
     private final String error;
 

@@ -1,3 +1,5 @@
+package back;
+
 public class Point {
     private final int x;
     private final double y;
